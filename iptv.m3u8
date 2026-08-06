@@ -124,34 +124,8 @@ https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/variant.m3u8
 
 #♥♥♥♥♥♥ DOCUMENTALES ♥♥♥♥♥♥
 
-#EXTINF:Pluto TV Naturaleza
-https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d8d10ce06a9665fe54bf74a/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5d8d10ce06a9665fe54bf74a&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=962&terminate=false&userId=
-#EXTINF:0,ANIMAL PLANET HD
-http://190.0.241.181:8000/play/a00y/index.m3u8
-#EXTINF:0,LOVE NATURE HD
-#http://190.0.241.181:8000/play/LOVENATURE/index.m3u8
-https://d18dyiwu97wm6q.cloudfront.net/playlist2160p.m3u8
-#EXTINF:11,History Channel
-http://181.78.71.5:4890/play/a043/index.m3u8
-#EXTINF:11,HISTORY HD
-http://45.166.92.22:58001/play/a038/index.m3u8
-#EXTINF:11,HISTORY 2 HD
-http://45.166.92.22:58001/play/a04x/index.m3u8
-#EXTINF:11,HISTORY CHANNEL HD
-http://190.0.241.181:8000/play/a04k/index.m3u8
-#EXTINF:11,NAT GEO HD
-http://181.78.71.5:4890/play/a061/index.m3u8
-#EXTINF:11,DISCOVERY CHANNEL HD
-http://45.166.92.22:58001/play/a01n/index.m3u8
-#EXTINF:0,DISCOVERY HD
-http://181.119.66.30:8000/play/a051/index.m3u8
-#EXTINF:0,CGTN DOCUMENTAL
-http://181.119.66.30:8000/play/45/index.m3u8
-#EXTINF:0,DISCOVERY WORLD HD
-http://181.119.66.30:8000/play/a04j/index.m3u8
 
 #♥♥♥♥♥♥ PELICULAS ♥♥♥♥♥♥
-
 #EXTINF:0,FMH MOVIES
 https://live-evg25.tv360.bitel.com.pe/bitel/fmhmovies/chunks.m3u8
 #EXTINF:0,Like
@@ -160,24 +134,7 @@ https://live-evg25.tv360.bitel.com.pe/bitel/liketv/chunks.m3u8
 https://stmv5.voxtvhd.com.br/hiperconectados/hiperconectados/playlist.m3u8
 #EXTINF:0,AlternaTV
 https://alternatv.ar/stream/hls/live.m3u8
-#EXTINF:0, RAKUTEN TV ACTION MOVIES
-#https://rakuten-actionmovies-2-eu.rakuten.wurl.tv/playlist.m3u8
-https://rakuten-actionmovies-2-es.samsung.wurl.com/manifest/playlist.m3u8
-#EXTINF:0, RAKUTEN TV SPOTLIGHT
-#https://rakuten-spotlight-2-eu.rakuten.wurl.tv/playlist.m3u8
-https://rakuten-spotlight-2-es.samsung.wurl.com/manifest/playlist.m3u8
-#EXTINF:0, MY TIME MOVIE NETWORK
-https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:0, RAKUTEN TV COMEDY MOVIES
-#https://rakuten-comedymovies-2-eu.rakuten.wurl.tv/playlist.m3u8
-https://rakuten-comedymovies-2-es.samsung.wurl.com/manifest/playlist.m3u8
-#EXTINF:0, RAKUTEN TV TOP FREE
-https://rakuten-topfree-2-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:0, RAKUTEN TV FAMILY
-https://rakuten-family-2-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:0, RAKUTEN TV SHOWS
-#https://rakuten-tvshows-2-eu.rakuten.wurl.tv/playlist.m3u8
-https://rakuten-tvshows-2-es.samsung.wurl.com/manifest/playlist.m3u8
+
 
 #♥♥♥♥♥♥ SERIES ♥♥♥♥♥♥
 
@@ -193,59 +150,4 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60
 
 #♥♥♥♥♥♥ MUSICALES ♥♥♥♥♥♥
 
-#EXTINF:0,TOP LATINO
-https://live-evg25.tv360.bitel.com.pe/bitel/toplatino/chunks.m3u8
-#EXTINF:0,VM LATINO
-https://live-evg25.tv360.bitel.com.pe/bitel/vmlatino/bitel/vmlatino_ori_480p/chunks.m3u8
-#EXTINF:TV Sistemas Cuzco
-https://stmv1.voxhdnet.com/sistemascusco/sistemascusco/playlist.m3u8
-#EXTINF:0,QELLO CONCERTS BY STINGRAY
-https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
-#EXTINF:0,STINGRAY POP ADULT
-https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:0,STINGRAY CLASSIC ROCK
-https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:0,STINGRAY EVERYTHING '80S
-https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:0,STINGRAY FLASHBACK 70'S
-https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:0,STINGRAY NOTHIN' BUT 90S
-https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:0,STINGRAY ROCK ALTERNATIVE
-https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:0,VEVO 80S
-http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5fd7b8bf927e090007685853/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=-1&deviceLon=-1&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
-#EXTINF:0,VEVO 90S
-http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5fd7bb1f86d94a000796e2c2/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=-1&deviceLon=-1&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
-#EXTINF:0,KARAOKE POR STINGRAY
-http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5f85cf621d6d2200079f1de0/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
-#EXTINF:0,VH1 CLASSICS
-http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/6076cd1df8576d0007c82193/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
-#EXTINF:0,VH1+ – PLUTO TV
-https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61cd822216e2fd00086d0aeb/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:0,MTV PLUTO TV
-http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5fab088b3279760007d4e4fd/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
-#EXTINF:0,MTV Classic
-http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5de91b7ea86ee60009d89e75/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
-#EXTINF:0,HTV SD
-http://190.0.241.181:8000/play/a06u/index.m3u8
-#EXTINF:0,MI MUSICASALSA
-http://190.0.241.181:8000/play/a01o/index.m3u8
-#EXTINF:0,MTV 00s
-http://190.0.241.181:8000/play/a05v/index.m3u8
-#EXTINF:0,MTV HD
-http://190.0.241.181:8000/play/a01m/index.m3u8
-#EXTINF:0,MTV LIVE HD
-http://190.0.241.181:8000/play/a04s/index.m3u8
-#EXTINF:0,MTV
-http://181.78.73.221:8000/play/a10d/index.m3u8
-#EXTINF:0,MTV HD
-http://181.78.73.221:8000/play/a159/index.m3u8
-#EXTINF:0,MTV LIVE HD
-http://181.78.73.221:8000/play/a13z/index.m3u8
-#EXTINF:0,MTV
-http://181.78.71.5:4890/play/a047/index.m3u8
-#EXTINF:0,MTV LIVE HD
-http://181.119.66.30:8000/play/a04b/index.m3u8
-#EXTINF:0,MTV SIM HD
-http://45.166.92.22:58001/play/a018/index.m3u8
+
