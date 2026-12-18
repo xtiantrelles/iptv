@@ -71,13 +71,11 @@ https://jireh-6-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda256
 #EXTINF:0,LATINA NOTICIAS HD
 https://jireh-4-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latinanoticias/latinanoticias.smil/latinanoticias/livestream0/chunks.m3u8?dpssid=b2441964830695d33b6e9226&sid=ba5t1l1xb2947359936695d34892b6fd&ndvc=0
 #EXTINF:0,LATINA CLASICOS HD
-https://jireh-5-hls-video-us-isp.dps.live/hls-video/plus226/latina2/latina2.smil/latina2/livestream0/chunks.m3u8?dpssid=b2441964830695d33b6e9226&sid=ba5t1l1xb230414153695d34ad95d6d&ndvc=0
+https://jireh-8-hls-video-us-isp.dps.live/hls-video/plus226/latina2/latina2.smil/latina2/livestream0/chunks.m3u8?ndvc=1&dpssid=r1us964810453c57671c39c410c6f6806e2266716ab9d&sid=5f12e2f8148c8244f6377fbe
 #EXTINF:0,AMERICA TV HD
 http://181.188.216.5:18000/play/a014/index.m3u8
 #EXTINF:0,PANAMERICANA HD
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(JbmMzjFztVsCKR_Dln_tE27k7LjqYdvU2XeRKq_IBnwUX3CY6taFik39VKlhINoj_EC3IRstRUkkOLcJK-PpvF_6xmp6OTYETfSffaWbsz9ptTYAL_gzpeic3Xp94NFF)/cloud/3/xa50i1c/s/live-720.m3u8#cell=lcf2-eu-north-1a
-#https://cdnhd.iblups.com/hls/ptv2.m3u8
-#http://38.183.182.166:8000/play/a0ii/index.m3u8
+https://live2.eu-north-1a.cf.dmcdn.net/sec2(UefGxtWsQWoRQySORa3eIvtrrVaCA2MfkQ9niIPTtoJJSjbWZcX7c-CjrkKbLmQ89Y2FVjukRjRHoWrTVV0thL6dY5k01VSkO5i-G7YJOO3RJ1f6OBRnsfCbrvz5-TauXEhAMEpjMeRBtxjHVmUwCBaxaILauHXgwyO5O9Y7LNlyN9zkhZIoMMEmBUcTfrMtEGGVR0ivU9-fAwAfzcn3lA)/cloud/006/3/xa50i1c/s/live-h264-720.m3u8#cell=lcf2-eu-north-1a#https://cdnhd.iblups.com/hls/ptv2.m3u8
 #EXTINF:0,ATV
 https://alba-pe-atv-atv.stream.mediatiquestream.com/index.m3u8
 #EXTINF:0,ATV+ SD
